@@ -1,0 +1,58 @@
+# ============================================================
+# CITATION.cff (How to cite this project)
+# ============================================================
+# REQ: Professional open projects SHOULD include this file.
+# USAGE: See https://citation-file-format.github.io/ for details.
+# check with:
+# uvx cffconvert --validate
+
+cff-version: "1.2.0"
+message: "If you use this work, please cite it using the metadata in CITATION.cff."
+type: software
+
+title: "Structural Explainability MapSpec Adapter for SSSOM"
+version: "0.1.0"
+date-released: "2026-12-17"
+
+authors:
+  - family-names: Case
+    given-names: Denise M.
+    orcid: "https://orcid.org/0000-0001-6165-7389"
+    affiliation: "Northwest Missouri State University, School of Computer Science and Information Systems, Maryville, MO, USA"
+
+repository-code: "https://github.com/structural-explainability/se-adapter-sssom"
+url: "https://github.com/structural-explainability/se-adapter-sssom"
+license: MIT
+
+abstract: >
+  An adapter that connects the Simple Standard for Sharing Ontological
+  Mappings (SSSOM) to the Structural Explainability MapSpec (se-mapspec)
+  interfaces. It inspects native SSSOM TSV mapping sets with the established
+  sssom-py parser in declared parsing modes, records each attempted mode's
+  verdict, diagnostics, and warnings, and checks native metadata keys,
+  columns, and rows independently of the parser verdict.
+  Available mapping assertions are exposed through MapSpec mapping views
+  (source, relation, target, justification, modifier).
+  The native artifact remains authoritative and is preserved byte for byte.
+  Missing mapping views, unprojected fields, and known limitations are
+  reported.
+  Installing the package registers the adapter with se-mapspec through a
+  Python entry point, and its tests run se-mapspec's shared adapter contract.
+  Observed sssom-py behaviors are documented, including strict-mode rejection
+  of standard metadata in sssom-py 0.4.23.
+
+# REQ: Same keywords as pyproject.toml, alphabetical, no duplicates.
+keywords:
+  - interoperability
+  - mapping-inspection
+  - mapspec
+  - ontology-mapping
+  - plugin-architecture
+  - provenance
+  - python
+  - reproducibility
+  - research-software
+  - semantic-mapping
+  - sssom
+  - sssom-py
+  - structural-explainability

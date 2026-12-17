@@ -1,0 +1,108 @@
+# ============================================================
+# SE_MANIFEST.toml (Repository Declaration)
+# ============================================================
+
+schema = "se-manifest-schema"
+schema_version = "0.6.1"
+schema_url = "https://raw.githubusercontent.com/structural-explainability/se-manifest-schema/main/manifest-schema.toml"
+
+# === Framework Context ===
+
+[meta]
+framework = "Structural Explainability"
+framework_url = "https://github.com/structural-explainability"
+purpose = "Declares this repository's role in the Structural Explainability ecosystem."
+
+# === Repository Identity ===
+
+[repository]
+organization = "structural-explainability"
+name = "se-adapter-sssom"
+class = "adapter"
+kind = "mapping"
+since = "2026"
+status = "active"
+summary = "SSSOM adapter for native mapping inspection and MapSpec mapping views."
+
+# === Layer Position ===
+
+[layer]
+role = "adapter"
+space = "mapping"
+
+# === Dependency Declarations ===
+
+[depends]
+required = [{ repository = "se-mapspec", kind = "semantic", version = "main" }]
+optional = []
+
+# === Provided Artifacts ===
+
+[provides]
+artifacts = [
+    "sssom-adapter",
+    "sssom-native-inspection",
+    "sssom-native-field-checks",
+    "sssom-native-row-checks",
+    "sssom-mapping-view",
+    "sssom-projection-report",
+]
+
+# === Scope ===
+
+[scope]
+includes = [
+    "inspection of native SSSOM TSV mapping sets",
+    "recording of parser verdicts, diagnostics, and warnings by parsing mode",
+    "independent checks of native metadata keys and column names against the SSSOM schema",
+    "independent checks of required native fields and mapping row counts",
+    "projection of native mapping rows into MapSpec mapping views",
+    "byte-for-byte preservation of authoritative native artifacts",
+    "reporting of unprojected fields and known limitations",
+    "adapter registration through Python entry points",
+    "conformance testing against the shared MapSpec adapter contract",
+]
+
+excludes = [
+    "definition of the SSSOM standard or schema",
+    "definition of shared MapSpec vocabulary or adapter contracts",
+    "modification of authoritative native artifacts",
+    "determination of semantic correctness of mapping assertions",
+    "determination of entity identity or equivalence",
+    "independent certification of full SSSOM specification conformance",
+    "cross-representation comparison and translation orchestration",
+    "domain-specific reasoning or inference",
+]
+
+# === Compatibility ===
+
+[compatibility]
+constitution = "main"
+kernel = "main"
+mapspec = "main"
+
+# === Validation ===
+
+[validation]
+entrypoint = "none"
+
+# === Naming ===
+
+[naming]
+pattern = "se-adapter-{standard}"
+
+# === Governance ===
+
+[governance]
+authority = "structural-explainability"
+
+# === Citation ===
+
+[citation]
+cff = "CITATION.cff"
+preferred = "CITATION.cff"
+
+# === Traceability ===
+
+[traceability]
+identifier_map = "none"
